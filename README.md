@@ -1,6 +1,6 @@
 Independent Open-Source Contributor and Advisor
 
-Committer and PMC Member of [Apache Airflow](https://airflow.apache.org/)
+Committer and PMC Member of [Apache Airflow](https://airflow.apache.org/), PMC Chair of [Apache Magpie](https://magpie.apache.org/)
 
 Member of [The Apache Software Foundation](https://www.apache.org/)
 
